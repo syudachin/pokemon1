@@ -128,6 +128,6 @@ export const config = {
   matcher: [
     // 認証の対象外（中身は公開されても問題ないもの）:
     //   JS/CSS などのビルド成果物、manifest とアイコン（ホーム画面への追加に必要）、Service Worker 本体
-    "/((?!_next/static|_next/image|favicon\\.ico|manifest\\.webmanifest|icons/|apple-icon\\.png|serwist/).*)",
+    "/((?!_next/static|_next/image|favicon\\.ico|icon\\.png|manifest\\.webmanifest|icons/|apple-icon\\.png|serwist/).*)",
   ],
 };

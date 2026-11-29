@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#dc2626"/>
-  <!-- 中央 60% 以内に収め、maskable でも欠けないようにする -->
-  <polygon points="290,110 170,280 245,280 215,402 345,222 268,222" fill="#ffffff"/>
-</svg>

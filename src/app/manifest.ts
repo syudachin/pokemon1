@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
+    id: "/",
     name: "タイプ相性チェッカー",
     short_name: "相性",
     description: "相手ポケモンの弱点タイプをすぐに調べられるツール",
