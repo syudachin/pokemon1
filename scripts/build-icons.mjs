@@ -30,10 +30,11 @@ async function render(file, size, scale) {
   console.log(`→ ${path.relative(root, file)}`);
 }
 
-await render(path.join(outDir, "icon-192.png"), 192, 0.86);
-await render(path.join(outDir, "icon-512.png"), 512, 0.86);
+// アイコンを変えたときはファイル名も変える（同じ URL だと端末や Service Worker に古い画像が残るため）
+await render(path.join(outDir, "piplup-192.png"), 192, 0.86);
+await render(path.join(outDir, "piplup-512.png"), 512, 0.86);
 // maskable は端が丸や角丸に切り抜かれるため、中央 80% の安全領域に収まるよう小さめにする
-await render(path.join(outDir, "maskable-512.png"), 512, 0.66);
+await render(path.join(outDir, "piplup-maskable-512.png"), 512, 0.66);
 // iOS のホーム画面用（app/apple-icon.png は Next.js が自動で <link> を出力する）
 await render(path.join(root, "src", "app", "apple-icon.png"), 180, 0.8);
 // ブラウザのタブに出るアイコン（app/icon.png も Next.js が自動で <link> を出力する）
