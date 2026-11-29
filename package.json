@@ -6,12 +6,17 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "gen:data": "node scripts/build-data.mjs",
+    "gen:icons": "node scripts/build-icons.mjs"
   },
   "dependencies": {
+    "@serwist/turbopack": "9.5.15",
+    "esbuild": "0.28.2",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "serwist": "9.5.15"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
